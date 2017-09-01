@@ -1,6 +1,6 @@
 # Welcome to the whfrp3e wiki!
 
-This is a bookkeeping service for players of Wahammer Fantasy Roleplay 3rd Edition. With its publisher no longer expanding the product line, it might be difficult to find local players to game with. There are certainly existing solutions to accommodate remote play, however this project aims to provide the same experience with the convenience of the web.
+This is a bookkeeping service for players of Wahammer Fantasy Roleplay 3rd Edition. With its publisher no longer carrying the product line (or any other Games Workshop product, for that matter), it might be difficult to find local players to game with. There are certainly existing solutions to accommodate remote play, however this project aims to provide the same experience with the convenience of the web.
 
 ##           What does it do?
 
